@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Petscor</title>
+    <style>
+      body{font-family:Arial;background:#f2f2f2;margin:20px;}
+      header{background:#75695c;color:white;padding:20px;text-align:center;}
+      section{background:white;padding:15px;margin-top:15px;border-radius:10px;}
+      button{background:#ffff00;padding:10px;border:none;border-radius:8px;cursor:pointer;}
+    </style>
+  </head>
+  
+  <body>
+    <header>
+      <h1>Petscor</h1>
+      <p>Nos dedicamos a la venta y al cuidado de mascotas domesticas y accesorios relacionados a ellos</p>
+    </header>
+    
+    <section>
+      <h2>Nuestro propósito</h2>
+      <p>Creemos que cada mascota merece una segunda oportunidad. Nuestro propósito es
+  encontrar hogares responsables y llenos de amor, donde cada animal pueda
+  recibir el cuidado, el cariño y la felicidad que merece.</p>
+       <button onclick="mostrarMensaje()">Conoce nuestras mascotas</button>
+      <p id="mensaje"></p>
+    </section>
+    
+    <section>
+      <h2>Contacto</h2>
+      <p>Correo: petscor@gmail.com</p>
+      <p>Red social: @Petscormach</p>
+    </section>
+
+     <script>
+      function mostrarMensaje(){
+        document.getElementById('mensaje').innerHTML='¡Bienvenido a la Fan Zone Mundialista!';
+      }
+    </script>
+  </body>
+</html>
